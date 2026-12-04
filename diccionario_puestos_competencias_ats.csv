@@ -1,0 +1,102 @@
+﻿Puesto_de_Trabajo,Area_o_Sector,Competencia_1,Competencia_2,Competencia_3
+Desarrollador de Software / Software Engineer,Desarrollo de Software,Git,Clean Code,Resolución de Problemas Técnicos
+Desarrollador Frontend,Tecnología e Informática,JavaScript / TypeScript,React / Vue / Angular,Diseño Responsivo / CSS3
+Desarrollador Backend,Tecnología e Informática,Diseño de APIs RESTful,Bases de Datos (SQL/NoSQL),Arquitectura de Microservicios
+Desarrollador Full Stack,Tecnología e Informática,Integración Frontend/Backend,Control de Versiones (Git),Despliegue en la Nube
+Ingeniero DevOps,Tecnología e Informática,CI/CD Pipelines,Docker / Kubernetes,Infraestructura como Código (IaC)
+Ingeniero de Datos (Data Engineer),Tecnología e Informática,ETL / Pipelines de Datos,Apache Spark / SQL,Almacenamiento de Datos (Data Warehousing)
+Científico de Datos (Data Scientist),Tecnología e Informática,Machine Learning,Python / R,Análisis Estadístico
+Administrador de Sistemas / SysAdmin,Tecnología e Informática,Administración de Redes y Servidores,Seguridad Informática,Scripting (Bash/PowerShell)
+Ingeniero de Ciberseguridad,Tecnología e Informática,Análisis de Vulnerabilidades,Protocolos de Seguridad,Gestión de Incidentes
+Arquitecto de Cloud,Tecnología e Informática,AWS / Azure / GCP,Diseño de Arquitecturas Escalables,Seguridad en la Nube
+Administrador de Bases de Datos (DBA),Tecnología e Informática,Optimización de Consultas SQL,Respaldos y Recuperación,Gestión de Permisos y Seguridad
+Ingeniero de QA / Tester,Tecnología e Informática,Pruebas Automatizadas (Selenium/Cypress),Diseño de Planes de Prueba,Detección y Reporte de Bugs
+Desarrollador Móvil (iOS/Android),Tecnología e Informática,Swift / Kotlin / React Native,Publicación en Stores,Gestión de Memoria y Rendimiento
+Especialista en Inteligencia Artificial,Tecnología e Informática,Redes Neuronales / Deep Learning,Procesamiento de Lenguaje Natural (NLP),Modelado Predictivo
+Product Owner,Gestión de Producto,Gestión del Product Backlog,Metodologías Ágiles (Scrum/Kanban),Priorización de Requisitos
+Scrum Master,Gestión de Proyecto,Facilitación de Ceremonias Scrum,Remoción de Impedimentos,Coaching de Equipos Ágiles
+Project Manager / Director de Proyectos,Gestión de Proyecto,Gestión de Presupuestos y Plazos,Gestión de Riesgos,Gestión de Stakeholders
+Director de Producto (Product Manager),Gestión de Producto,Estrategia de Producto,Análisis de Métricas (KPIs),Investigación de Usuarios
+Gestor de Proyectos Tecnológicos,Gestión de Proyecto,Planificación de Sprints,Gestión de Recursos Técnicos,Comunicación Interdepartamental
+Especialista en Marketing Digital,Marketing,Estrategia de Marketing de Contenidos,Analítica Web (Google Analytics),SEO / SEM
+Especialista SEO,Marketing,Auditoría Técnica SEO,Investigación de Palabras Clave,Link Building
+Especialista SEM / Performance Manager,Marketing,Gestión de Campañas Google Ads / Meta Ads,Optimización de CPA y ROI,A/B Testing
+Community Manager,Marketing,Gestión de Redes Sociales,Creación de Contenido,Atención al Cliente Digital
+Copywriter / Redactor Publicitario,Marketing,Redacción Persuasiva,Storytelling,Optimización de Conversión (CRO)
+Diseñador UX/UI,Diseño y Creatividad,Wireframing y Prototipado (Figma),Investigación de Usuarios (UX Research),Diseño de Interfaz de Usuario
+Especialista en Inbound Marketing,Marketing,Automatización de Marketing (HubSpot),Nutrición de Leads (Lead Nurturing),Email Marketing
+Director de Marketing (CMO),Marketing,Estrategia de Marca,Gestión del Presupuesto de Marketing,Liderazgo de Equipos Creativos
+Gestor de Eventos / Event Planner,Comunicación,Organización Logística,Negociación con Proveedores,Gestión de Presupuesto de Eventos
+Especialista en Relaciones Públicas (PR),Comunicación,Relaciones con Medios de Comunicación,Gestión de Crisis de Reputación,Redacción de Notas de Prensa
+Ejecutivo de Ventas / Account Executive,Ventas,Negociación y Cierre de Ventas,Gestión de Pipeline en CRM,Prospección de Clientes
+Desarrollador de Negocio (BDR / SDR),Ventas,Outbound Cold Calling / Emailing,Calificación de Clientes Potenciales,Identificación de Oportunidades
+Key Account Manager (KAM),Ventas,Gestión de Cuentas Clave,Retención y Fidelización de Clientes,Estrategias de Cross-selling y Upselling
+Director Comercial / Sales Director,Ventas,Definición de Estrategia de Ventas,Liderazgo de Equipos Comerciales,Pronóstico de Ventas (Sales Forecasting)
+Atención al Cliente / Customer Support,Ventas,Resolución de Incidencias,Gestión de Tickets (Zendesk/Freshdesk),Empatía y Escucha Activa
+Customer Success Manager,Ventas,Onboarding de Clientes,Reducción de Churn,Análisis de Satisfacción (NPS)
+Analista Financiero,Finanzas,Modelado Financiero,Análisis de Valoración y Rentabilidad,Elaboración de Informes Financieros
+Contador / Contable,Finanzas,Conciliación Bancaria,Cierre Contable Mensual/Anual,Cumplimiento Fiscal y Tributario
+Auditor Financiero,Finanzas,Revisión de Estados Financieros,Control Interno,Evaluación de Riesgos Financieros
+Director Financiero (CFO),Finanzas,Gestión de Tesorería y Flujo de Caja,Planificación Financiera Estratégica,Relación con Inversores y Bancos
+Administrativo / Asistente Administrativo,Administración,Gestión Documental,Facturación y Cobros,Manejo de Herramientas Ofimáticas (Excel/Word)
+Controller Financiero,Finanzas,Control de Presupuestos y Desviaciones,Reporting Ejecutivo,Optimización de Costes
+Recruiter / Especialista en Selección,Recursos Humanos,Criba Curricular y Entrevistas,Sourcing en LinkedIn Recruiter,Gestión del Ciclo de Selección
+Generalista de Recursos Humanos,Recursos Humanos,Gestión de Nóminas y Contratos,Relaciones Laborales,Administración de Personal
+HR Business Partner (HRBP),Recursos Humanos,Alineación Estratégica del Talento,Gestión del Cambio Organizacional,Desarrollo de Planes de Carrera
+Especialista en Formación y Desarrollo,Recursos Humanos,Diseño de Planes de Capacitación,Evaluación del Desempeño,Gestión de Plataformas LMS
+Especialista en Compensation & Benefits,Recursos Humanos,Diseño de Políticas Salariales,Análisis de Equidad Interna y Mercado,Gestión de Beneficios Sociales
+Director de Operaciones (COO),Operaciones,Optimización de Procesos,Gestión de Equipos Multidisciplinares,Estrategia Operativa
+Manager de Cadena de Suministro (Supply Chain),Logística,Gestión de Inventarios y Stock,Planificación de la Demanda,Coordinación Logística Internacional
+Gestor de Compras / Buyer,Logística,Negociación con Proveedores,Evaluación de Calidad y Costes,Gestión de Órdenes de Compra
+Responsable de Almacén,Logística,Control de Entradas y Salidas de Mercancía,Gestión de Sistemas WMS,Prevención de Riesgos Laborales en Almacén
+Analista de Procesos / Mejora Continua,Operaciones,Metodología Lean / Six Sigma,Mapeo de Procesos (BPMN),Eliminación de Desperdicios (Muda)
+Ingeniero Industrial,Ingeniería,Diseño y Optimización de Procesos,Control de Calidad,Gestión de la Producción
+Ingeniero Mecánico,Ingeniería,Diseño CAD (SolidWorks/AutoCAD),Cálculo de Estructuras y Materiales,Mantenimiento Industrial
+Ingeniero Eléctrico,Ingeniería,Diseño de Instalaciones Eléctricas,Normativa de Seguridad Eléctrica,Mantenimiento de Sistemas de Potencia
+Ingeniero Civil,Ingeniería,Dirección de Obra,Cálculo Estructural,Gestión de Presupuestos de Construcción
+Responsable de Calidad (QA Manager Industrial),Ingeniería,Normativa ISO 9001,Auditorías de Calidad,Gestión de No Conformidades
+Ingeniero de Mantenimiento,Ingeniería,Planificación de Mantenimiento Preventivo/Correctivo,Análisis de Fallos (RCA),Gestión de Repuestos
+Técnico de Prevención de Riesgos Laborales (PRL),Salud y Seguridad,Evaluación de Riesgos Laborales,Formación en Seguridad,Investigación de Accidentes
+Médico General,Salud,Diagnóstico y Tratamiento Clínico,Atención Primaria y Pacientes,Historia Clínica Electrónica
+Enfermero / Enfermera,Salud,Cuidado y Monitorización de Pacientes,Administración de Medicación,Primeros Auxilios y Soporte Vital
+Farmacéutico,Salud,Dispensación de Medicamentos,Atención Farmacéutica,Control de Stock de Farmacia
+Fisioterapeuta,Salud,Evaluación Neuromuscular,Rehabilitación Física,Diseño de Planes de Ejercicio Terapéutico
+Psicólogo / Psicóloga,Salud,Evaluación Psicológica,Terapia Cognitivo-Conductual,Elaboración de Informes Clínicos
+Odontólogo / Dentista,Salud,Diagnóstico Bucodental,Tratamientos Odontológicos,Manejo de Instrumental Odontológico
+Nutricionista / Dietista,Salud,Diseño de Planes Nutricionales Customizados,Educación Alimentaria,Evaluación Antropométrica
+Profesor de Educación Secundaria,Educación,Diseño de Programas Curriculares,Gestión del Aula,Evaluación Continuada
+Maestro de Educación Infantil / Primaria,Educación,Desarrollo Pedagógico,Atención a la Diversidad,Comunicación con las Familias
+Profesor Universitario / Investigador,Educación,Investigación Académica y Publicaciones,Docencia Superior,Dirección de Tesis / Trabajos
+Diseñador Instruccional / Instructional Designer,Educación,Diseño de Cursos e-Learning,Creación de Material Didáctico,Manejo de Herramientas de Autor (Storyline/Rise)
+Tutor / Mentor Online,Educación,Dinamización de Comuniades de Aprendizaje,Seguimiento Personalizado del Alumno,Feedback Formativo
+Abogado / Asesor Jurídico,Legal,Redacción y Revisión de Contratos,Asesoramiento Legal,Resolución de Litigios
+Abogado Laboralista,Legal,Negociación Colectiva,Derecho del Trabajo y Seguridad Social,Representación en Juicios Laborales
+Abogado Corporativo / Mercantil,Legal,Derecho Societario,Operaciones de M&A (Fusiones y Adquisiciones),Cumplimiento Normativo Corporativo
+Especialista en Cumplimiento (Compliance Officer),Legal,Prevención de Riesgos Penales/Regulatorios,Implementación de Códigos Éticos,Auditorías de Cumplimiento
+DPO / Delegado de Protección de Datos,Legal,Cumplimiento del RGPD / LOPD,Evaluaciones de Impacto (DPIA),Gestión de Brechas de Seguridad
+Director de Hotel / Hotel Manager,Hostelería,Gestión de Operaciones Hoteleras,Revenue Management,Control de Satisfacción del Cliente
+Chef / Jefe de Cocina,Hostelería,Diseño de Menús y Escandallos,Gestión de Equipos de Cocina,Control de Estándares de Higiene (APPCC)
+Camarero / Maître,Hostelería,Atención al Cliente en Sala,Gestión de Reservas y Comandero,Venta Cruzada de Carta y Vinos
+Recepcionista de Hotel,Hostelería,Check-in / Check-out,Gestión de PMS (Opera/Cloudbeds),Resolución de Incidencias de Huéspedes
+Agente de Viajes,Turismo,Reserva de Vuelos y Ofertas Turísticas,Asesoramiento en Destinos,Gestión de GDS (Amadeus)
+E-commerce Manager,Retail y E-commerce,Gestión de Plataformas (Shopify/Magento/Amazon),Optimización del Funnel de Conversión,Gestión de Catálogo Digital
+Store Manager / Director de Tienda,Retail y E-commerce,"Gestión de KPIs de Tienda (Ticket Medio, Conversión)",Liderazgo de Equipos de Tienda,Visual Merchandising
+Visual Merchandiser,Retail y E-commerce,Diseño de Escaparates y Layout,Análisis de Ventas por Espacio,Implantación de Guías de Estilo
+Cajero / Dependiente de Tienda,Retail y E-commerce,Cobro y Arqueo de Caja,Atención Directa al Cliente,Reposición y Ordenación de Stock
+Diseñador Gráfico,Diseño y Creatividad,"Adobe Creative Cloud (Photoshop, Illustrator, InDesign)",Diseño de Identidad Visual,Preprensa y Artes Finales
+Edición de Vídeo / Editor Audiovisual,Audiovisual,Premiere Pro / DaVinci Resolve,Edición de Audio y Color,Montaje Narrativo
+Fotógrafo / Fotógrafa,Audiovisual,Iluminación de Estudio y Exterior,Retoque Digital (Lightroom/Photoshop),Dirección de Fotografía
+Animador Motion Graphics,Diseño y Creatividad,After Effects,Animación 2D/3D,Storyboarding
+Periodista / Redactor de Noticias,Comunicación,Investigación Periodística,Redacción de Reportajes y Entrevistas,Edición CMS (WordPress)
+Arquitecto,Arquitectura,Diseño Arquitectónico,Modelado BIM (Revit),Gestión de Licencias y Normativas
+Agente Inmobiliario / Real Estate Agent,Bienes Raíces,Captación de Inmuebles,Negociación y Cierre Inmobiliario,Valoración de Propiedades
+Jefe de Obra,Construcción,Supervisión de Ejecución de Obra,Control de Seguridad en Cargas/Estructuras,Gestión de Subcontratas
+Trabajador Social,Servicios Sociales,Evaluación de Necesidades Sociales,Gestión de Ayudas y Recursos Públicos,Intervención Familiar
+Educador Social,Servicios Sociales,Diseño de Proyectos de Intervención Social,Mediación Comunitaria,Acompañamiento a Colectivos Vulnerables
+Técnico de Laboratorio,Ciencia R&D,Manejo de Equipamiento de Laboratorio,Preparación y Análisis de Muestras,Registro de Datos según Protocolos GLP
+Biotecnólogo / Investigador R&D,Ciencia R&D,"Técnicas de Biología Molecular (PCR, Western Blot)",Diseño Experimental,Análisis de Datos Científicos
+Administrador de Fincas,Bienes Raíces,Gestión de Comunidades de Propietarios,Contabilidad de Fincas,Resolución de Conflictos Vecinales
+Asesor Financiero / Personal Banker,Finanzas,Gestión de Patrimonios,Asesoramiento en Inversiones,Planificación Financiera Familiar
+Community Health Worker / Promotor de Salud,Salud,Educación Sanitaria Comunitaria,Prevención de Enfermedades,Enlace con Servicios de Salud
+Ingeniero Ambiental,Ingeniería,Evaluación de Impacto Ambiental,Gestión de Residuos,Cumplimiento de Normativa Medioambiental
+Especialista en Logística Inversa,Logística,Gestión de Devoluciones,Sostenibilidad en Cadena de Suministro,Optimización de Flujos de Retorno
